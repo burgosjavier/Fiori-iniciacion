@@ -1,0 +1,28 @@
+{
+   "ShipName": "",
+   "CountryKey": "",
+   "Countries": [
+    {
+       "key": "",
+       "text": "" 
+    },
+    {
+       "key": "Germany",
+       "text": "Germany" 
+    },
+    {
+       "key": "Mexico",
+       "text": "Mexico" 
+    },
+        {
+       "key": "Argentina",
+       "text": "Argentina" 
+    },
+        {
+       "key": "USA",
+       "text": "USA" 
+    }
+   ],
+
+   "Currency": "USD"
+}

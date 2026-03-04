@@ -1,9 +1,22 @@
 <mvc:View controllerName="invoicejavier.invoices.controller.MainView"
     xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
     <content>
-        <Text text="Hola Mundo Javier Burgos">       </Text>
+        <Panel id="panel" headerText="Selection Screen">
+            <Label id="labelShipName" labelFor="shipname" text="Ship Name" class="sapUiSmallMargin" > </Label>
+            <Input id="shipname" width="200px" class="sapUiSmallMarginEnd"></Input>
+            <Label id="labelCountry" text="Country"  class="sapUiSmallMargin"></Label>
+            <Select id="slCountry"  
+                    selectedKey="{selectionScreen/CountryKey}" 
+                    forceSelection="false"  
+                    items="{selectionScreen>/Countries}">
+                <items>
+                <core:Item id="_IDGenItem"  key="{selectionScreen>key}" text="{selectionScreen>text}"/>
+                </items>
+            </Select>
+        </Panel>   
     </content>
     </Page>
 </mvc:View>
